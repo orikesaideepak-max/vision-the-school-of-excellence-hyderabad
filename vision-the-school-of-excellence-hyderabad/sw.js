@@ -1,7 +1,7 @@
 /* VISION school site service worker: cache the page + logo so the
    installed app opens fast and works offline. Same-origin only. */
 var CACHE = "vision-school-v1";
-var FILES = ["index.html", "logo.jpg", "manifest.json"];
+var FILES = ["index.html", "logo.jpg", "manifest.json", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", function (e) {
   e.waitUntil(

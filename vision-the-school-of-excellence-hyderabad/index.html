@@ -686,6 +686,10 @@
     .lbi-link{transition:none;}
   }
 
+/* Mobile fixes (27 Nov): reveals fade in faster on phones so cards never sit
+   washed out while scrolling; hero buttons stack on very narrow screens. */
+@media (max-width:520px){ html.js-anim .reveal{transition-duration:.35s;} }
+@media (max-width:380px){ .hero-cta{flex-direction:column;align-items:stretch;} .hero-cta .btn{width:100%;} }
 </style>
 </head>
 <body>
@@ -779,7 +783,7 @@
     <div class="stat"><div class="num" data-count="20">20</div><div class="lbl">Teaching &amp; Support Staff</div></div>
     <div class="stat"><div class="num" data-count="300">300</div><div class="lbl">Seat Auditorium</div></div>
     <div class="stat"><div class="num num-sm">Playgroup–10</div><div class="lbl">Classes Offered</div></div>
-    <div class="stat"><div class="num" data-count="2025">2025</div><div class="lbl">Established</div></div>
+    <div class="stat"><div class="num">2025</div><div class="lbl">Established</div></div>
   </div>
 </div>
 

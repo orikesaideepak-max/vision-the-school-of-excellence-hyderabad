@@ -79,7 +79,7 @@
   }
   .topbar-in{display:flex;align-items:center;gap:14px;padding:8px 20px;max-width:none;margin:0;}
   .brand{display:flex;align-items:center;gap:11px;text-decoration:none;min-height:44px;}
-  .brand img{width:64px;height:64px;border-radius:50%;object-fit:cover;background:#fff;border:2px solid var(--gold);flex:none;box-shadow:0 0 0 3px rgba(201,162,39,.22), 0 4px 12px rgba(0,0,0,.35);}
+  .brand img{width:64px;height:64px;border-radius:50%;object-fit:cover;background:#fff;border:2px solid #fff;flex:none;box-shadow:0 0 0 3px rgba(255,255,255,.25), 0 4px 12px rgba(0,0,0,.35);}
   .brand .bname{color:#fff;font-family:"Cinzel",Georgia,serif;font-weight:700;font-size:1.1rem;letter-spacing:.14em;line-height:1.15;}
   .brand .bsub{color:var(--gold-bright);font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;line-height:1.2;}
   nav.mainnav{margin-left:auto;display:flex;align-items:center;gap:2px;flex-wrap:wrap;}
@@ -128,22 +128,20 @@
   .hero-medal{position:relative;width:204px;height:204px;margin:6px auto 24px;}
   .hero-medal::before{
     content:"";position:absolute;inset:-13px;border-radius:50%;
-    background:conic-gradient(from 0deg, transparent 0 42%, rgba(233,199,102,.95) 50%, transparent 58% 100%);
+    background:#fff;
     -webkit-mask:radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px));
     mask:radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px));
-    animation:spin 7s linear infinite;
   }
   .hero-medal::after{
     content:"";position:absolute;inset:-30px;border-radius:50%;
-    background:radial-gradient(circle, rgba(201,162,39,.38), transparent 65%);
+    background:radial-gradient(circle, rgba(255,255,255,.30), transparent 65%);
     z-index:0;
   }
-  @keyframes spin{to{transform:rotate(360deg);}}
   .hero-logo{
     position:relative;z-index:1;
     width:204px;height:204px;border-radius:50%;object-fit:cover;background:#fff;
-    border:6px solid var(--gold);
-    box-shadow:0 0 0 10px rgba(201,162,39,.14), 0 0 64px rgba(201,162,39,.5), 0 24px 50px rgba(0,0,0,.55);
+    border:6px solid #fff;
+    box-shadow:0 0 0 10px rgba(255,255,255,.14), 0 0 64px rgba(255,255,255,.35), 0 24px 50px rgba(0,0,0,.55);
     display:block;
   }
   .badge-adm{
@@ -420,7 +418,7 @@
     background-size:280% 100%,100% 100%;
     animation:titleShine 5.5s ease-in-out infinite;
   }
-  /* Logo medallion glow pulse (rotating gold arc already exists) */
+  /* Logo medallion glow pulse (white ring — revolving gold arc removed) */
   .hero-medal::after{animation:glowPulse 3.6s ease-in-out infinite;}
   @keyframes glowPulse{0%,100%{opacity:.75;transform:scale(1);}50%{opacity:1;transform:scale(1.09);}}
   /* Admission badge gentle float + hero fact chips bob (staggered) */
@@ -599,9 +597,9 @@
   .intro-dust i{position:absolute;border-radius:50%;background:radial-gradient(circle,#f3d98b 0%,rgba(201,162,39,.55) 45%,transparent 70%);opacity:0;animation:dustFloat 8s ease-in-out infinite;}
   .intro-medal{position:relative;width:216px;height:216px;margin-bottom:26px;animation:introPop .6s cubic-bezier(.22,.61,.36,1) both;}
   @keyframes introPop{from{opacity:0;transform:scale(.82);}to{opacity:1;transform:scale(1);}}
-  .intro-medal::before{content:"";position:absolute;inset:-13px;border-radius:50%;background:conic-gradient(from 0deg, transparent 0 42%, rgba(233,199,102,.95) 50%, transparent 58% 100%);-webkit-mask:radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px));mask:radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px));animation:spin 7s linear infinite;}
-  .intro-medal::after{content:"";position:absolute;inset:-34px;border-radius:50%;background:radial-gradient(circle, rgba(201,162,39,.42), transparent 65%);z-index:0;animation:glowPulse 3.6s ease-in-out infinite;}
-  .intro-logo{position:relative;z-index:1;width:216px;height:216px;border-radius:50%;object-fit:cover;background:#fff;border:6px solid var(--gold);box-shadow:0 0 0 10px rgba(201,162,39,.14), 0 0 64px rgba(201,162,39,.5), 0 24px 50px rgba(0,0,0,.55);display:block;}
+  .intro-medal::before{content:"";position:absolute;inset:-13px;border-radius:50%;background:#fff;-webkit-mask:radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px));mask:radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px));}
+  .intro-medal::after{content:"";position:absolute;inset:-34px;border-radius:50%;background:radial-gradient(circle, rgba(255,255,255,.30), transparent 65%);z-index:0;animation:glowPulse 3.6s ease-in-out infinite;}
+  .intro-logo{position:relative;z-index:1;width:216px;height:216px;border-radius:50%;object-fit:cover;background:#fff;border:6px solid #fff;box-shadow:0 0 0 10px rgba(255,255,255,.14), 0 0 64px rgba(255,255,255,.35), 0 24px 50px rgba(0,0,0,.55);display:block;}
   .intro-name{font-family:"Cinzel",Georgia,serif;font-size:clamp(2.4rem,9vw,4rem);font-weight:700;letter-spacing:.16em;line-height:1.05;margin:0 0 8px;background:linear-gradient(100deg, transparent 42%, rgba(255,255,255,.9) 50%, transparent 58%),linear-gradient(180deg,#ffffff 32%,#f3d98b 76%,#c9a227);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;background-size:280% 100%,100% 100%;animation:introFadeUp .7s ease .25s both, titleShine 5.5s ease-in-out 1s infinite;}
   .intro-sub{font-family:"Cinzel",Georgia,serif;letter-spacing:.42em;text-transform:uppercase;font-size:clamp(.7rem,2.4vw,.95rem);color:var(--gold-bright);margin:0 0 14px;text-indent:.42em;animation:introFadeUp .7s ease .5s both;}
   .intro-tag{font-family:Georgia,serif;font-style:italic;font-size:clamp(1.05rem,3vw,1.35rem);color:#fff;margin:0;animation:introFadeUp .7s ease .7s both;}
